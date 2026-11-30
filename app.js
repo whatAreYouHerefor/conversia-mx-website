@@ -49,4 +49,5 @@ const syncSidebar = () => document.querySelectorAll('[data-view]').forEach(butto
   button.classList.toggle('demo-active', selected);
   button.setAttribute('aria-pressed', String(selected));
 });
-new MutationObserver(syncSidebar).observe(document.querySelector('.demo-tabs'),{subtree:true,attributes:true,attributeFilter:['aria-selected']});
+const demoTabs = document.querySelector('.demo-tabs');
+if (demoTabs) new MutationObserver(syncSidebar).observe(demoTabs,{subtree:true,attributes:true,attributeFilter:['aria-selected']});

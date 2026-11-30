@@ -7,3 +7,45 @@
 /* Prominent, explicit language switch on both language versions. */
 .nav-actions .language{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:44px;padding:10px 14px;border:1.5px solid #71985d;border-radius:8px;background:#edf5e4;color:#143f2c;font-size:1rem;font-weight:700;line-height:1.2;white-space:nowrap;text-decoration:none}.language-icon{flex-shrink:0}.nav-actions .language:hover{background:#d4f19b;border-color:#315d37}.nav-actions .language:focus-visible{outline:3px solid #315d37;outline-offset:3px}
 @media(max-width:600px){.nav-actions .language{gap:6px;padding:10px;font-size:.875rem}.language-icon{width:16px;height:16px}.nav-actions{gap:6px}}
+
+/* Solution cards and product pages */
+.solution-plans { grid-template-columns:repeat(3,minmax(0,1fr)); }
+.solution-plans .plan { padding:28px; }
+.solution-plans .plan > p:first-of-type { flex:1; }
+.offer-price { margin:8px 0 5px; font-size:1.25rem; font-weight:700; line-height:1.25; }
+.offer-price strong { display:inline-block; font-size:clamp(1.8rem,3vw,2.55rem); letter-spacing:-.055em; }
+.offer-price span { white-space:nowrap; font-size:.88rem; }
+.solution-plans .plan .monthly { min-height:3em; margin-bottom:20px; }
+.solution-plans + .price-foot { margin-bottom:0; }
+.pricing-section + .demo-intro { padding-top:64px; }
+
+.product-detail { padding-block:44px 80px; }
+.product-back { display:inline-block; margin-bottom:30px; color:var(--green); font-weight:700; text-underline-offset:4px; }
+.product-detail .eyebrow { margin-bottom:16px; }
+.product-layout { display:grid; grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr); align-items:start; gap:clamp(24px,5vw,80px); }
+.product-layout h1 { font-size:clamp(2.5rem,5vw,4rem); margin-bottom:20px; }
+.product-list { padding-left:20px; color:var(--muted); }
+.product-tax { margin:14px 0 0; }
+.activation-box { display:grid; grid-template-columns:minmax(0,1fr) auto; align-items:center; gap:28px; margin-top:48px; padding:28px; border:1px solid var(--line); border-radius:14px; }
+.activation-box h2 { font-size:clamp(1.55rem,3vw,2rem); margin-bottom:10px; }
+.activation-box p:last-child { margin-bottom:0; }
+.activation-action .offer-price { margin-bottom:14px; }
+.product-example { display:grid; gap:7px; padding:26px; background:#eaf2df; border:1px solid #d5e1c4; border-radius:14px; }
+.product-example span { color:var(--muted); font-size:.875rem; }
+.product-example strong { font-size:1.4rem; line-height:1.25; }
+.product-example p { margin:0; }
+.insurance-pricing { margin-top:48px; }
+.insurance-pricing h2 { font-size:clamp(1.7rem,4vw,2.5rem); margin-bottom:0; }
+.insurance-pricing .plans { margin-top:20px; }
+.migration-note { margin-top:24px; color:var(--muted); }
+.migration-note a { color:var(--green); font-weight:700; text-underline-offset:4px; }
+
+@media (max-width:900px) {
+  .solution-plans { grid-template-columns:1fr; }
+  .solution-plans .plan .monthly { min-height:0; }
+}
+@media (max-width:700px) {
+  .product-layout, .activation-box { grid-template-columns:1fr; }
+  .product-detail { padding-block:28px 55px; }
+  .pricing-section + .demo-intro { padding-top:45px; }
+}
