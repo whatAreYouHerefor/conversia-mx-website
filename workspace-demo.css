@@ -1,0 +1,70 @@
+.wk-demo .demo-sidebar { background: #f8f9f6; }
+.wk-demo .demo-sidebar > b { margin-bottom: 0; }
+.wk-demo .demo-sidebar .wk-brand { padding: 0 8px; margin-bottom: 20px; }
+.wk-demo .inbox-panel { grid-template-columns: minmax(170px, 1fr) minmax(0, 3fr); }
+
+.wk-contacts, .wk-assistant { min-height: 560px; background: #fff; }
+.wk-contacts { padding: 24px; }
+.wk-header h3 { margin: 0 0 5px; font-size: clamp(1.8rem, 4vw, 2.4rem); }
+.wk-header p, .wk-count, .wk-history p, .wk-assistant-note { color: var(--muted); font-size: .85rem; }
+.wk-stats, .wk-filters { display: grid; gap: 10px; margin-bottom: 14px; }
+.wk-stats { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.wk-stats > div { padding: 13px 15px; border: 1px solid var(--line); border-radius: 10px; background: #fafbf9; }
+.wk-stats span { display: block; color: var(--muted); font-size: .79rem; }
+.wk-stats strong { font-size: 1.6rem; line-height: 1.2; }
+.wk-filters { grid-template-columns: minmax(0, 1fr) auto auto; }
+.wk-filters input, .wk-filters select, .wk-assistant button {
+  min-height: 40px;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: #fff;
+  color: var(--ink);
+  font: inherit;
+  font-size: .84rem;
+  padding: 8px 10px;
+}
+.wk-filters input, .wk-filters select { min-width: 0; }
+.wk-table-wrap { border: 1px solid var(--line); border-radius: 10px; overflow: hidden; }
+.wk-table { width: 100%; border-collapse: collapse; text-align: left; font-size: .84rem; line-height: 1.4; }
+.wk-table th, .wk-table td { padding: 13px 10px; vertical-align: top; }
+.wk-table thead { background: #f2f4f0; }
+.wk-table tbody tr + tr { border-top: 1px solid var(--line); }
+.wk-table tbody th { display: flex; align-items: center; gap: 8px; }
+.wk-table th small { display: block; font-weight: 400; color: var(--muted); }
+.wk-avatar { border-radius: 50%; padding: 7px; background: #e7eee5; color: #17583b; flex: none; }
+.wk-pill { display: inline-block; padding: 3px 7px; border-radius: 99px; background: #edf0ea; line-height: 1.25; }
+.wk-high { background: #fde9e5; color: #862b26; }
+.wk-low { background: #e6eff9; color: #215279; }
+.wk-count { margin: 12px 0 0; }
+
+.wk-assistant { display: grid; grid-template-columns: minmax(135px, 1fr) minmax(0, 4fr); }
+.wk-history { background: #f8f9f6; border-right: 1px solid var(--line); padding: 20px 14px; }
+.wk-history h4 { margin: 0 0 8px; }
+.wk-history button { width: 100%; margin-bottom: 7px; text-align: left; }
+.wk-assistant-main { min-width: 0; display: flex; flex-direction: column; }
+.wk-assistant-header { display: flex; align-items: center; justify-content: space-between; gap: 10px; border-bottom: 1px solid var(--line); padding: 14px 20px; }
+.wk-assistant-header h3 { margin: 0; font-size: 1.14rem; }
+.wk-assistant button:disabled { opacity: .6; cursor: default; }
+.wk-assistant button:hover:not(:disabled) { background: #f1f6ef; }
+.wk-assistant-body { padding: 32px 20px 14px; text-align: center; }
+.wk-assistant-body h4 { margin: 0 0 10px; font-size: clamp(1.25rem, 3vw, 2rem); letter-spacing: -.03em; }
+.wk-assistant-body [data-demo-welcome] p { color: var(--muted); max-width: 46ch; margin: 0 auto 22px; }
+.wk-prompts { display: flex; flex-wrap: wrap; justify-content: center; gap: 7px; }
+.wk-answer { max-width: 52ch; margin: 20px auto 0; text-align: left; line-height: 1.55; font-size: .94rem; }
+.wk-answer p { margin: 0 0 9px; }
+.wk-question { width: fit-content; margin-left: auto !important; padding: 7px 12px; border-radius: 12px; background: #edf4e9; }
+.wk-assistant-note { margin: auto 20px 16px; text-align: center; }
+
+@media (max-width: 760px) {
+  .wk-contacts { padding: 16px; }
+  .wk-demo .inbox-panel { grid-template-columns: 1fr; }
+  .wk-table-wrap { overflow-x: auto; }
+  .wk-table { min-width: 600px; }
+  .wk-assistant { grid-template-columns: 1fr; min-height: 440px; }
+  .wk-history { display: none; }
+}
+@media (max-width: 460px) {
+  .wk-stats > div { padding: 8px; }
+  .wk-filters { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .wk-filters input { grid-column: 1 / -1; }
+}
