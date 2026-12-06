@@ -87,10 +87,27 @@
 .showcase-support span, .showcase-support strong { display: block; }
 .showcase-support strong { margin-top: 5px; font-size: .9rem; }
 .solution-plans { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 16px; }
-.solution-plans .plan { padding: 23px; }
+.solution-plans .plan {
+  display: grid;
+  grid-row: span 5;
+  grid-template-rows: subgrid;
+  padding: 23px;
+  min-width: 0;
+}
+.solution-plans .plan h3,
+.solution-plans .offer-description,
+.solution-plans .offer-price,
+.solution-plans .offer-cost p,
+.solution-plans .plan .button { margin: 0; }
 .solution-plans .offer-description { color: var(--muted); font-size: .98rem; }
-.offer-cost { min-height: 74px; display: grid; align-content: end; margin-bottom: 16px; }
-.offer-cost p { margin: 0; }
+.solution-plans .offer-cost {
+  display: grid;
+  grid-row: span 2;
+  grid-template-rows: subgrid;
+}
+.solution-plans .offer-price span { display: block; }
+.solution-plans .offer-cost > p:only-child { grid-row: 2; }
+.solution-plans .plan .button { align-self: stretch; text-align: center; }
 .offer-price span { white-space: normal; }
 .product-detail .plan h2, .product-section h2 { font-size: clamp(1.6rem, 3vw, 2.25rem); margin-bottom: 12px; }
 .product-detail .plan > .button { margin-top: 12px; }
@@ -110,6 +127,6 @@
 }
 @media (max-width: 690px) {
   .solution-plans, .product-section .connection-grid { grid-template-columns: 1fr; }
-  .offer-cost { min-height: 0; }
+  .solution-plans .offer-cost > p:only-child { grid-row: 1 / -1; }
   .product-section { margin-top: 30px; }
 }
