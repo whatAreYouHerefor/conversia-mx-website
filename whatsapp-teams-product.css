@@ -4,3 +4,37 @@
 @media(prefers-reduced-motion:reduce){.teams-product{scroll-behavior:auto}}
 .teams-product{font-family:Inter,system-ui,sans-serif;color:var(--ink);font-size:16px;line-height:1.55}.teams-product .facts span{white-space:normal}.teams-product .pay-link{display:inline-block;margin-top:8px;color:var(--green);text-decoration:underline;font-weight:750}.teams-product .setup-area .mock{align-self:center}
 .teams-product .hero-grid>.price{font-size:1rem;line-height:1.5;letter-spacing:normal}.teams-product .price .row{font-size:1rem;flex-wrap:wrap}.teams-product .price .policy{font-size:.9rem;line-height:1.5;letter-spacing:normal}.teams-product .price .btn{font-size:1rem;letter-spacing:normal;box-sizing:border-box}
+
+/* Keep the setup fee prominent at every card width. */
+.teams-product .hero-grid > .price {
+  container-type: inline-size;
+  min-width: 0;
+  padding: clamp(22px, 2.5vw, 38px);
+}
+.teams-product .price h3 { font-size: clamp(22px, 2vw, 28px); line-height: 1.2; margin: 0 0 18px; }
+.teams-product .price .row {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  gap: 8px 16px;
+  align-items: center;
+  padding: 14px 0;
+  font-size: 1rem;
+  line-height: 1.4;
+}
+.teams-product .price .row:first-of-type { grid-template-columns: 1fr; padding-top: 0; }
+.teams-product .price .row:first-of-type b {
+  text-align: start;
+  font-size: clamp(32px, 8cqi, 42px);
+  line-height: 1.12;
+  letter-spacing: -.025em;
+}
+.teams-product .price .row:nth-of-type(2) b { font-size: 1.18rem; }
+.teams-product .price .policy { font-size: 1rem; line-height: 1.5; margin: 16px 0 20px; }
+.teams-product .price .btn { min-height: 48px; font-size: 1.05rem; }
+@media (min-width: 851px) {
+  .teams-product .hero-grid { grid-template-columns: minmax(0, .92fr) minmax(0, 1.08fr); gap: clamp(32px, 4vw, 58px); }
+}
+@container (max-width: 320px) {
+  .teams-product .price .row { grid-template-columns: 1fr; }
+  .teams-product .price .row b { text-align: start; }
+}
