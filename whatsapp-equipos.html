@@ -7,45 +7,76 @@
 <meta name="description" content="Usa un número de WhatsApp para que tu equipo lea y responda conversaciones desde una bandeja compartida. Configuramos un flujo inicial para recopilar información y el equipo puede tomar el chat cuando haga falta.">
 <link rel="stylesheet" href="style.css">
 <link rel="stylesheet" href="workspace-refresh.css?v=20261130-2">
+<link rel="stylesheet" href="whatsapp-teams-product.css">
 </head>
 <body>
 <a class="skip" href="#main">Ir al contenido</a>
 <header><div class="nav-wrap"><a class="brand" href="index.html" aria-label="Conversia MX"><span class="brand-mark">CMX</span><span>CONVERSIA MX</span></a><button class="mobile-toggle" aria-controls="navigation" aria-expanded="false" aria-label="Abrir menú">☰</button><nav id="navigation" aria-label="Principal"><a href="index.html#workspace">Plataforma</a><a href="index.html#connections">Conexiones</a><a href="index.html#implementation">Implementación</a><a href="index.html#plans">Soluciones y precios</a></nav><div class="nav-actions"><a class="language" href="whatsapp-teams.html" lang="en" hreflang="en" aria-label="Switch to English"><svg class="language-icon" aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c5 5 5 13 0 18M12 3c-5 5-5 13 0 18"/></svg><span>English</span></a><a class="login" href="https://conversiamx.ai/login">Acceder</a><a class="nav-cta" href="index.html#consultation">Solicitar una demo</a></div></div></header>
-<main id="main">
-<section class="wrap product-detail">
-  <a class="product-back" href="index.html#plans">← Todas las soluciones</a>
-  <p class="eyebrow">WhatsApp para equipos</p>
-  <div class="product-layout">
-    <div>
-      <h1>Dale un siguiente paso a cada consulta de WhatsApp.</h1>
-      <p class="lead">Usa un número de WhatsApp para que tu equipo lea y responda conversaciones desde una bandeja compartida. Configuramos un flujo inicial para recopilar información y el equipo puede tomar el chat cuando haga falta.</p>
-    </div>
-    <div class="plan">
-      <div class="offer-price"><strong>$8,980</strong> <span>MXN de configuración, pago único</span></div>
-      <p class="micro product-tax">Además, $1,290 MXN al mes.</p>
-      <p>Primer mes <strong>$10,270 MXN</strong></p>
-      <div class="purchase-summary">
-        <p><strong>Compra en Stripe</strong></p>
-        <a class="button primary" href="https://buy.stripe.com/00waEZ9fP8KS0Rn2XNfQI0G" target="_blank" rel="noopener">1. Pagar configuración</a>
-        <p><a class="button outline" href="https://buy.stripe.com/6oUeVf0Jj4uC8jP9mbfQI0z" target="_blank" rel="noopener">2. Activar mensualidad de $1,290 MXN</a></p>
-        <p class="micro">Completa ambos pagos con el mismo correo. Stripe abre en otra pestaña para que puedas volver y completar el segundo paso. Después de la compra, Eddie de CMX te escribirá para revisar tu número y coordinar la configuración.</p>
-      </div>
-      <p class="micro product-tax">La configuración tiene un precio base de $449 USD. Conversión mostrada a 20 MXN por USD. Stripe muestra el importe final. Precios antes de impuestos aplicables. El consumo de mensajería se cobra por separado.</p>
-    </div>
-  </div>
-  <section class="product-section">
-    <h2>Qué incluye</h2>
-    <div class="connection-grid">
-      <article class="connection-card"><h3>Bandeja compartida</h3><p>Reúne los chats de un número elegible para que hasta tres usuarios puedan ver la conversación y responder con contexto.</p></article>
-      <article class="connection-card"><h3>Flujo inicial de atención</h3><p>Acordamos contigo qué preguntas hacer y qué datos recopilar para que tu equipo pueda dar el siguiente paso.</p></article>
-      <article class="connection-card"><h3>Activación y arranque</h3><p>La configuración incluye la activación estándar del número y una sesión de arranque. Si el número requiere migración, revisamos el caso antes de confirmar el alcance.</p></article>
-    </div>
-  </section>
-  <section class="activation-box" id="activate" aria-labelledby="activate-title">
-    <div><h2 id="activate-title">¿Solo necesitas conectar tu número?</h2><p>La activación independiente cuesta $350 MXN y se cotiza por separado si requiere migración.</p></div>
-    <a class="button outline" href="activar-whatsapp.html">Ver activación y pasos de pago</a>
-  </section>
-</section>
+<main id="main" class="teams-product">
+
+<section class="hero"><div class="shell">
+<a class="back" href="index.html#plans">Productos y servicios</a>
+<div class="hero-grid">
+<div><p class="eyebrow">WhatsApp para equipos</p>
+<h1>Atiende WhatsApp con tu equipo, desde un solo lugar.</h1>
+<p class="lead">Conecta un número elegible de WhatsApp Business a Conversia MX. Automatiza las respuestas iniciales y retoma cada conversación con el contexto necesario para dar seguimiento.</p>
+<div class="actions"><a class="btn" href="#incluye">Ver qué incluye</a></div>
+<div class="facts"><span>Hasta tres usuarios</span><span>Un número elegible</span></div>
+</div>
+<aside class="price" id="compra" aria-labelledby="plan-title"><h3 id="plan-title">WhatsApp para equipos</h3>
+<div class="row"><span>Configuración inicial · pago único</span><b>$449 USD</b></div>
+<div class="row"><span>Acceso a la plataforma · mensualidad</span><b>$1,290 MXN</b></div>
+<div class="row total"><span>Total del primer mes</span><b>$449 USD + $1,290 MXN</b></div>
+<p class="policy">La configuración tiene un precio base en USD. Si eliges pagarla en pesos, Stripe muestra la conversión antes de confirmar. La mensualidad se cobra en MXN. El consumo de mensajería y los impuestos aplicables se cobran por separado.</p>
+<button class="btn" id="checkout" type="button">Ver los pasos de pago</button>
+</aside>
+</div></div></section>
+<section class="section" id="incluye"><div class="shell">
+<h2>Qué incluye tu plan</h2>
+<p class="intro">La mensualidad te da acceso a la plataforma de Conversia MX. La configuración inicial incluye la conexión del número, un flujo de atención acordado y una sesión de capacitación para tu equipo.</p>
+<div class="cards">
+<article class="card"><span class="feature-tag" aria-hidden="true">▤</span><h3>Bandeja compartida</h3><p>Hasta tres integrantes pueden acceder a la plataforma para leer y responder las conversaciones de un mismo número de WhatsApp Business.</p></article>
+<article class="card"><span class="feature-tag" aria-hidden="true">↻</span><h3>Respuestas automáticas</h3><p>Configuramos un flujo inicial para responder las preguntas frecuentes que definamos contigo y recopilar los datos necesarios para el seguimiento.</p></article>
+<article class="card"><span class="feature-tag" aria-hidden="true">◎</span><h3>Atención personal cuando la necesitas</h3><p>Tu equipo puede tomar el control de una conversación y responder directamente desde la misma bandeja.</p></article>
+<article class="card"><span class="feature-tag" aria-hidden="true">☷</span><h3>Contactos y resúmenes</h3><p>Guarda y organiza los contactos con los datos disponibles. Consulta un resumen del chat para saber qué pidió el cliente y retomar el seguimiento.</p></article>
+<article class="card"><span class="feature-tag" aria-hidden="true">✧</span><h3>Asistente de IA para tu equipo</h3><p>Consulta las conversaciones y los registros disponibles para preparar borradores de respuesta y próximos pasos para revisión.</p></article>
+<article class="card"><span class="feature-tag" aria-hidden="true">✓</span><h3>Activación y capacitación inicial</h3><p>La configuración incluye la activación estándar de un número elegible y una sesión de capacitación inicial para tu equipo.</p></article>
+</div></div></section>
+<section class="section setup-area"><div class="shell plan-grid">
+<div><h2>Qué sucede después de contratar</h2>
+<ol class="steps">
+<li class="step"><h3>Coordinamos la implementación</h3><p>Después de la compra, CMX se pondrá en contacto contigo por correo para coordinar la configuración de tu número, el acceso de tu equipo y el flujo inicial de atención.</p></li>
+<li class="step"><h3>Configuramos y probamos el flujo</h3><p>Conectamos el número elegible y probamos contigo las respuestas automáticas y la atención personal desde la bandeja.</p></li>
+<li class="step"><h3>Capacitamos a tu equipo</h3><p>En una sesión inicial, revisamos cómo responder, consultar resúmenes y dar seguimiento desde la plataforma.</p></li>
+</ol>
+</div>
+<figure class="mock" style="margin:0">
+<div class="mock-head"><span>Bandeja compartida</span><small>WhatsApp Business</small></div>
+<div class="chat">
+<div class="msg"><b>Ana · Cliente</b><span>Hola, ¿puedo agendar una visita el viernes?</span></div>
+<div class="msg reply"><b>Respuesta automática</b><span>Con gusto. ¿Te queda mejor por la mañana o por la tarde?</span></div>
+<div class="msg"><b>Ana</b><span>Por la tarde, por favor.</span></div>
+<div class="summary"><b>Resumen para el equipo</b><span>Ana prefiere el viernes por la tarde. Siguiente paso: confirmar disponibilidad.</span></div>
+<div class="msg reply"><b>Laura · Equipo</b><span>Hola, Ana. Soy Laura. Voy a revisar qué horarios tenemos disponibles.</span></div>
+</div>
+<figcaption class="mock-foot">Ejemplo ilustrativo con datos ficticios.</figcaption>
+</figure></div></section>
+<section class="section"><div class="shell faq">
+<h2>Antes de contratar</h2>
+<details><summary>¿Puedo usar mi número actual?</summary><p>Sí, si tu número es elegible. Si lo administra otro proveedor o requiere migración, podemos revisar el caso antes de que pagues para confirmar el alcance y cualquier costo adicional.</p></details>
+<details><summary>¿Qué se cotiza por separado?</summary><p>La migración, cuando sea necesaria, y las integraciones con CRM, calendarios u otras herramientas se revisan y cotizan por separado. El consumo de mensajería se cobra según el uso.</p></details>
+<details><summary>¿Y si solo quiero registrar mi número?</summary><p>La activación independiente conecta un número elegible a la API de WhatsApp Business. El plan para equipos añade acceso a la plataforma, una bandeja compartida y un flujo inicial de atención. <a class="pay-link" href="activar-whatsapp.html">Ver activación independiente</a></p></details>
+</div></section>
+
+<dialog aria-labelledby="checkout-title" id="payment-panel">
+<h2 id="checkout-title">Cómo se completa la compra</h2>
+<ol class="steps">
+<li class="step"><h3>Paga la configuración inicial</h3><p>El primer pago cubre la configuración del número y el flujo acordado.</p><a class="pay-link" href="https://buy.stripe.com/00waEZ9fP8KS0Rn2XNfQI0G" target="_blank" rel="noopener">Pagar configuración en Stripe</a></li>
+<li class="step"><h3>Activa la mensualidad</h3><p>Usa el mismo correo en ambos pagos de Stripe. CMX te contactará a ese correo para coordinar la configuración.</p><a class="pay-link" href="https://buy.stripe.com/6oUeVf0Jj4uC8jP9mbfQI0z" target="_blank" rel="noopener">Activar mensualidad en Stripe</a></li>
+</ol>
+<form method="dialog"><button class="btn">Cerrar</button></form>
+</dialog>
+<script>const paymentPanel = document.getElementById('payment-panel'); document.getElementById('checkout').addEventListener('click', () => paymentPanel.showModal());</script>
 </main>
 <footer class="wrap"><div><a class="brand" href="index.html">CONVERSIA MX</a><p>Una plataforma adaptada a tu negocio. Un equipo que te acompaña.</p><div class="social-footer"><a href="https://www.facebook.com/share/18xxEL4nfW/?mibextid=wwXIfr">Facebook</a><a href="https://www.tiktok.com/@conversia.mxico">TikTok</a><a href="https://www.linkedin.com/in/conversiamexico/">LinkedIn</a><a href="https://www.instagram.com/conversiamexico/">Instagram</a></div></div><div class="footer-links"><a href="https://conversiamx.ai/login">Acceder</a><a href="privacidad.html">Privacidad</a><a href="terminos.html">Términos</a><a href="whatsapp-teams.html">English</a><span>© 2026</span></div></footer>
 <script src="app.js"></script>

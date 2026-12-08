@@ -7,45 +7,76 @@
 <meta name="description" content="Give your team one shared inbox to read and reply from your WhatsApp number. We configure an initial flow to collect information, and staff can take over when an inquiry needs a personal reply.">
 <link rel="stylesheet" href="style.css">
 <link rel="stylesheet" href="workspace-refresh.css?v=20261130-2">
+<link rel="stylesheet" href="whatsapp-teams-product.css">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
 <header><div class="nav-wrap"><a class="brand" href="index-en.html" aria-label="Conversia MX"><span class="brand-mark">CMX</span><span>CONVERSIA MX</span></a><button class="mobile-toggle" aria-controls="navigation" aria-expanded="false" aria-label="Open menu">☰</button><nav id="navigation" aria-label="Main"><a href="index-en.html#workspace">Platform</a><a href="index-en.html#connections">Connections</a><a href="index-en.html#implementation">Implementation</a><a href="index-en.html#plans">Solutions &amp; pricing</a></nav><div class="nav-actions"><a class="language" href="whatsapp-equipos.html" lang="es" hreflang="es" aria-label="Cambiar a español"><svg class="language-icon" aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c5 5 5 13 0 18M12 3c-5 5-5 13 0 18"/></svg><span>Español</span></a><a class="login" href="https://conversiamx.ai/login">Sign in</a><a class="nav-cta" href="index-en.html#consultation">Request a demo</a></div></div></header>
-<main id="main">
-<section class="wrap product-detail">
-  <a class="product-back" href="index-en.html#plans">← All solutions</a>
-  <p class="eyebrow">WhatsApp for teams</p>
-  <div class="product-layout">
-    <div>
-      <h1>Give every WhatsApp inquiry a clear next step.</h1>
-      <p class="lead">Give your team one shared inbox to read and reply from your WhatsApp number. We configure an initial flow to collect information, and staff can take over when an inquiry needs a personal reply.</p>
-    </div>
-    <div class="plan">
-      <div class="offer-price"><strong>$449</strong> <span>USD one-time setup</span></div>
-      <p class="micro product-tax">Plus $64.50 USD per month.</p>
-      <p>First month <strong>$513.50 USD</strong></p>
-      <div class="purchase-summary">
-        <p><strong>Buy through Stripe</strong></p>
-        <a class="button primary" href="https://buy.stripe.com/00waEZ9fP8KS0Rn2XNfQI0G" target="_blank" rel="noopener">1. Pay $449 USD for setup</a>
-        <p><a class="button outline" href="https://buy.stripe.com/6oUeVf0Jj4uC8jP9mbfQI0z" target="_blank" rel="noopener">2. Start monthly subscription</a></p>
-        <p class="micro">Use the same email for both payments. Stripe opens in a new tab so you can return here for the second step. After purchase, Eddie from CMX will email you to review your number and arrange setup.</p>
-      </div>
-      <p class="micro product-tax">The monthly subscription is priced at $1,290 MXN. Displayed conversions use 20 MXN per USD. Stripe shows the final amount. Prices exclude applicable taxes and messaging usage.</p>
-    </div>
-  </div>
-  <section class="product-section">
-    <h2>What’s included</h2>
-    <div class="connection-grid">
-      <article class="connection-card"><h3>Shared inbox</h3><p>Bring conversations from one eligible number into an inbox where up to three users can see the context and respond.</p></article>
-      <article class="connection-card"><h3>Configured intake flow</h3><p>We agree on the initial questions and customer information you need so your team can follow through.</p></article>
-      <article class="connection-card"><h3>Activation and onboarding</h3><p>Setup includes standard number activation and an onboarding session. If the number requires migration, we review your case before confirming the scope.</p></article>
-    </div>
-  </section>
-  <section class="activation-box" id="activate" aria-labelledby="activate-title">
-    <div><h2 id="activate-title">Just need to connect your number?</h2><p>Standalone setup is $17.50 USD. If the number needs migration, we quote it separately.</p></div>
-    <a class="button outline" href="activate-whatsapp.html">See activation and payment steps</a>
-  </section>
-</section>
+<main id="main" class="teams-product">
+
+<section class="hero"><div class="shell">
+<a class="back" href="index-en.html#plans">Products and services</a>
+<div class="hero-grid">
+<div><p class="eyebrow">WhatsApp for teams</p>
+<h1>Manage WhatsApp together from one workspace.</h1>
+<p class="lead">Connect an eligible WhatsApp Business number to Conversia MX. Automate initial replies and give your team the context it needs to take over and follow up.</p>
+<div class="actions"><a class="btn" href="#incluye">See what’s included</a></div>
+<div class="facts"><span>Up to three users</span><span>One eligible number</span></div>
+</div>
+<aside class="price" id="compra" aria-labelledby="plan-title"><h3 id="plan-title">WhatsApp for teams</h3>
+<div class="row"><span>One-time setup</span><b>$449 USD</b></div>
+<div class="row"><span>Monthly platform access</span><b>$1,290 MXN</b></div>
+<div class="row total"><span>First-month total</span><b>$449 USD + $1,290 MXN</b></div>
+<p class="policy">Setup is priced in USD. If you choose to pay for setup in another currency, Stripe shows the conversion before you confirm. The subscription is billed in MXN. Prices exclude applicable taxes and messaging usage.</p>
+<button class="btn" id="checkout" type="button">View payment steps</button>
+</aside>
+</div></div></section>
+<section class="section" id="incluye"><div class="shell">
+<h2>What your plan includes</h2>
+<p class="intro">Your subscription gives you access to the Conversia MX platform. One-time setup covers connecting your number, configuring an agreed intake workflow, and training your team.</p>
+<div class="cards">
+<article class="card"><span class="feature-tag" aria-hidden="true">▤</span><h3>Shared team inbox</h3><p>Up to three team members can sign in to read and reply to conversations from one WhatsApp Business number.</p></article>
+<article class="card"><span class="feature-tag" aria-hidden="true">↻</span><h3>Automated replies</h3><p>We configure an initial workflow to answer the common questions you select and collect the details your team needs for follow-up.</p></article>
+<article class="card"><span class="feature-tag" aria-hidden="true">◎</span><h3>Personal replies when needed</h3><p>Your team can take over a conversation and reply personally from the same inbox.</p></article>
+<article class="card"><span class="feature-tag" aria-hidden="true">☷</span><h3>Contacts and chat summaries</h3><p>Save and organize contacts with the information available. Read a chat summary to see what the customer asked for and pick up the follow-up.</p></article>
+<article class="card"><span class="feature-tag" aria-hidden="true">✧</span><h3>In-app AI assistant</h3><p>Use available conversations and records to draft replies and prepare next steps for your team to review.</p></article>
+<article class="card"><span class="feature-tag" aria-hidden="true">✓</span><h3>Activation and team training</h3><p>Setup includes standard activation for one eligible number and an initial training session for your team.</p></article>
+</div></div></section>
+<section class="section setup-area"><div class="shell plan-grid">
+<div><h2>What happens after you purchase</h2>
+<ol class="steps">
+<li class="step"><h3>We arrange setup with you</h3><p>After purchase, CMX will email you to coordinate setup for your number, team access, and initial workflow.</p></li>
+<li class="step"><h3>We configure and test your workflow</h3><p>We connect your eligible number and test automated replies and team handoff with you.</p></li>
+<li class="step"><h3>We train your team</h3><p>In your onboarding session, we show your team how to reply, read summaries, and follow up from the workspace.</p></li>
+</ol>
+</div>
+<figure class="mock" style="margin:0">
+<div class="mock-head"><span>Shared inbox</span><small>WhatsApp Business</small></div>
+<div class="chat">
+<div class="msg"><b>Ana · Customer</b><span>Hi, can I schedule a visit on Friday?</span></div>
+<div class="msg reply"><b>Automated reply</b><span>Of course. Does morning or afternoon work better?</span></div>
+<div class="msg"><b>Ana</b><span>Afternoon, please.</span></div>
+<div class="summary"><b>Team summary</b><span>Ana prefers Friday afternoon. Next step: confirm availability.</span></div>
+<div class="msg reply"><b>Laura · Team</b><span>Hi Ana, this is Laura. I’ll check which times are available.</span></div>
+</div>
+<figcaption class="mock-foot">Illustrative example using fictional data.</figcaption>
+</figure></div></section>
+<section class="section"><div class="shell faq">
+<h2>Before you purchase</h2>
+<details><summary>Can I use my current number?</summary><p>Yes, if your number is eligible. If another provider manages it or you need a migration, we can review the setup before you pay and confirm scope and any additional cost.</p></details>
+<details><summary>What is quoted separately?</summary><p>Any required migration and integrations with CRMs, calendars, or other tools are reviewed and quoted separately. Messaging charges are based on usage.</p></details>
+<details><summary>What if I only want to register my number?</summary><p>Standalone activation connects one eligible number to the WhatsApp Business API. The team plan adds access to the platform, a shared inbox, and a configured intake workflow. <a class="pay-link" href="activate-whatsapp.html">See standalone activation</a></p></details>
+</div></section>
+
+<dialog aria-labelledby="checkout-title" id="payment-panel">
+<h2 id="checkout-title">How to complete your purchase</h2>
+<ol class="steps">
+<li class="step"><h3>Pay the one-time setup fee</h3><p>Your first payment covers number setup and the agreed workflow.</p><a class="pay-link" href="https://buy.stripe.com/00waEZ9fP8KS0Rn2XNfQI0G" target="_blank" rel="noopener">Pay for setup in Stripe</a></li>
+<li class="step"><h3>Start your monthly subscription</h3><p>Use the same email for both Stripe payments. CMX will contact you at that address to arrange setup.</p><a class="pay-link" href="https://buy.stripe.com/6oUeVf0Jj4uC8jP9mbfQI0z" target="_blank" rel="noopener">Start subscription in Stripe</a></li>
+</ol>
+<form method="dialog"><button class="btn">Close</button></form>
+</dialog>
+<script>const paymentPanel = document.getElementById('payment-panel'); document.getElementById('checkout').addEventListener('click', () => paymentPanel.showModal());</script>
 </main>
 <footer class="wrap"><div><a class="brand" href="index-en.html">CONVERSIA MX</a><p>A platform adapted to your business. A team to support you.</p><div class="social-footer"><a href="https://www.facebook.com/share/18xxEL4nfW/?mibextid=wwXIfr">Facebook</a><a href="https://www.tiktok.com/@conversia.mxico">TikTok</a><a href="https://www.linkedin.com/in/conversiamexico/">LinkedIn</a><a href="https://www.instagram.com/conversiamexico/">Instagram</a></div></div><div class="footer-links"><a href="https://conversiamx.ai/login">Sign in</a><a href="privacy-policy.html">Privacy</a><a href="terms-en.html">Terms</a><a href="whatsapp-equipos.html">Español</a><span>© 2026</span></div></footer>
 <script src="app.js"></script>
