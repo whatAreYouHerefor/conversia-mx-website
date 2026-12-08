@@ -86,7 +86,7 @@
 .showcase-support > div { min-width: 0; padding: 13px 14px; border-radius: 12px; background: #ffffffed; line-height: 1.35; }
 .showcase-support span, .showcase-support strong { display: block; }
 .showcase-support strong { margin-top: 5px; font-size: .9rem; }
-.solution-plans { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 16px; }
+.solution-plans { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; }
 .solution-plans .plan {
   display: grid;
   grid-row: span 5;
